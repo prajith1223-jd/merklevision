@@ -1,0 +1,17 @@
+{
+  "name": "MerkleVision — Merkle Tree Demonstrator",
+  "short_name": "MerkleVision",
+  "description": "Interactive application that builds Merkle Trees from your transactions with step-by-step SHA-256 illustrations and final root answers.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#04070f",
+  "theme_color": "#06b6d4",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
